@@ -13,22 +13,16 @@ alias gcm='git commit -m '
 # laravel
 
 alias sail='./vendor/bin/sail'
-
-
-
-# directory navigation
-
-alias goto:code:fledermaus='cd ~/code/php/fledermaus-at'
-
+alias rector='.vendort/bin/rector'
 
 # directory projects
 
 ## fledermaus-at
-alias project:code:fledermaus-at='cd ~/code/php/fledermaus-at'
-alias project:documents:fledermaus-at='cd ~/documents/projects/fledermaus-at'
+alias project:fledermaus-at:code='cd ~/code/php/fledermaus-at'
+alias project:fledermaus-at='cd ~/documents/projects/fledermaus-at'
 
 ## starkbaum-me
-alias project:code:starkbaum-me='cd ~/code/php/starkbaum-me'
+alias project:starkbaum-me:code='cd ~/code/php/starkbaum-me'
 
 ## educators-support
 alias project:educators-support:code='cd ~/code/php/educators-support'
